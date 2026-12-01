@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 65 / 150 (43.3%)
+- **Completed:** 66 / 150 (44.0%)
 
 ---
 
@@ -152,7 +152,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 Greedy
 - [x] [Maximum Subarray](./C++/Medium/53. Maximum Subarray/)
-- [ ] Jump Game
+- [x] [Jump Game](./C++/Medium/55. Jump Game/)
 - [ ] Jump Game II
 - [ ] Gas Station
 - [ ] Hand of Straights
