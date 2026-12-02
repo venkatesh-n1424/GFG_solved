@@ -15,7 +15,7 @@ public:
         //     return dp[idx][jumps]=mini;
         // };
         // return fun(0,0);
-        //
+        //TC-O(n) sc-O(1)
         int j=0,l=0,r=0;
         while(r<n-1){
             int f=0;
