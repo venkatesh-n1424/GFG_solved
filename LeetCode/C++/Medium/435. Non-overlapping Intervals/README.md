@@ -1,6 +1,6 @@
 # 📝 435. Non-overlapping Intervals (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/non-overlapping-intervals)
+🔗 [Problem Link](https://leetcode.com/problems/non-overlapping-intervals/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -19,7 +19,7 @@ Given an array of intervals  `intervals`  where  `intervals[i] = [starti, endi]`
 
 **Note**  that intervals which only touch at a point are  **non-overlapping** . For example,  `[1, 2]`  and  `[2, 3]`  are non-overlapping.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: intervals = [[1,2],[2,3],[3,4],[1,3]]
