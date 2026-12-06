@@ -8,8 +8,8 @@
 Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 36 ms
+- **Memory:** 93.8 MB
 
 ---
 
