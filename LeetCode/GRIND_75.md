@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 44 / 75 (58.7%)
+- **Completed:** 45 / 75 (60.0%)
 
 ---
 
@@ -35,7 +35,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Longest Common Subsequence
 - [ ] Word Break
 - [x] [Combination Sum](./C++/Medium/39. Combination Sum/)
-- [ ] House Robber
+- [x] [House Robber](./C++/Medium/House Robber/)
 - [ ] House Robber II
 - [ ] Decode Ways
 - [ ] Unique Paths

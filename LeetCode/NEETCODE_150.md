@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 69 / 150 (46.0%)
+- **Completed:** 70 / 150 (46.7%)
 
 ---
 
@@ -126,7 +126,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 1-D Dynamic Programming
 - [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
 - [x] [Min Cost Climbing Stairs](./C++/Easy/746. Min Cost Climbing Stairs/)
-- [ ] House Robber
+- [x] [House Robber](./C++/Medium/House Robber/)
 - [ ] House Robber II
 - [ ] Longest Palindromic Substring
 - [ ] Palindromic Substrings
