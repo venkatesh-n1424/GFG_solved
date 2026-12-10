@@ -137,7 +137,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Multiply and Find Array Value
 
 ### 📂 MODULE  3.10: DPSTYLE PROBLEMS GIVES TLE
-- [x] [House Robber](./C++/Medium/198. House Robber/)
+- [x] [House Robber](./C++/Medium/House Robber/)
 - [x] [Jump Game](./C++/Medium/55. Jump Game/)
 - [ ] Stone Game
 - [ ] Matchsticks to Square
