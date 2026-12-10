@@ -3,6 +3,7 @@ public:
     int rob(vector<int>& nums) {
         //TC-O(N) Sc-O(1)
         int n=nums.size();
+        if(n<2) return nums[0];
         int prev1=nums[0],prev2=0;
         for(int i=1;i<n-1;i++){
             int st=nums[i]+prev2;

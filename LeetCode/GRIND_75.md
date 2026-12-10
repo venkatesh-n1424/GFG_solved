@@ -36,7 +36,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Word Break
 - [x] [Combination Sum](./C++/Medium/39. Combination Sum/)
 - [x] [House Robber](./C++/Medium/198. House Robber/)
-- [x] [House Robber II](./C++/Medium/House Robber II/)
+- [x] [House Robber II](./C++/Medium/213. House Robber II/)
 - [ ] Decode Ways
 - [ ] Unique Paths
 - [x] [Jump Game](./C++/Medium/55. Jump Game/)
