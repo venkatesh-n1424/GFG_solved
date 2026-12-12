@@ -38,7 +38,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [House Robber](./C++/Medium/198. House Robber/)
 - [x] [House Robber II](./C++/Medium/213. House Robber II/)
 - [ ] Decode Ways
-- [x] [Unique Paths](./C++/Medium/Unique Paths/)
+- [x] [Unique Paths](./C++/Medium/62. Unique Paths/)
 - [x] [Jump Game](./C++/Medium/55. Jump Game/)
 
 ### 📂 Graph
