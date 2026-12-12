@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 46 / 75 (61.3%)
+- **Completed:** 47 / 75 (62.7%)
 
 ---
 
@@ -38,7 +38,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [House Robber](./C++/Medium/198. House Robber/)
 - [x] [House Robber II](./C++/Medium/213. House Robber II/)
 - [ ] Decode Ways
-- [ ] Unique Paths
+- [x] [Unique Paths](./C++/Medium/Unique Paths/)
 - [x] [Jump Game](./C++/Medium/55. Jump Game/)
 
 ### 📂 Graph
