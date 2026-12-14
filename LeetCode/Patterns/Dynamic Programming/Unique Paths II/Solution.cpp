@@ -7,6 +7,7 @@ public:
     }
     int uniquePathsWithObstacles(vector<vector<int>>& obstacleGrid) {
         int m=obstacleGrid.size(),n=obstacleGrid[0].size();
+        vec
         return solve(m-1,n-1,obstacleGrid);
     }
 };
