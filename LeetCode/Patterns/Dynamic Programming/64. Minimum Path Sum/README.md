@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Matrix
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 16.2 MB
+- **Runtime:** 2 ms
+- **Memory:** 15.9 MB
 
 ---
 
