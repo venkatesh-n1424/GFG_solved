@@ -1,7 +1,7 @@
 class Solution {
 public:
     int solve(int i,int j,int n,int sum,vector<vector<int>>& mat){
-        if(i==n-1) return sum;
+        if(i==n) return sum;
         int b=INT_MAX,dr=INT_MAX,dl=INT_MAX;
         b=solve(i+1,j,n,sum+mat[i+1][j],mat);
         if(j>0) dl=solve(i+1,j-1,n,sum+mat[i+1][j-1],mat);
