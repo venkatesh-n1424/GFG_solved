@@ -11,11 +11,9 @@ public:
     }
     int minFallingPathSum(vector<vector<int>>& matrix) {
         int m=matrix.size();
-        // vector<vector<int>>& dp(m,vector<int>(m,-1));
-        
+        vector<vector<int>> dp(m,vector<int>(m,-1));
         int res=INT_MAX;
         for(int j=0;j<m;j++){
-            vector<vector<int>> dp(m,vector<int>(m,-1));
             res=min(res,solve(m-1,j,m,matrix,dp));
         }
         return res;
