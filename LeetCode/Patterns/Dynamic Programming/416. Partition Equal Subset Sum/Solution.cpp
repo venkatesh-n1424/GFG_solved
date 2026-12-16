@@ -17,17 +17,32 @@ public:
         int target=sum/2;
         // vector<vector<int>> dp(n,vector<int>(target+1,-1));
         // return solve(n-1,target,nums,dp);
-        vector<vector<bool>> dp(n,vector<bool>(sum+1,false));
-        for(int i=0;i<n;i++) dp[i][0]=true;
-        dp[0][nums[0]]=true;
+        //Tc-O(n*target) Sc-O(n*target)
+        // vector<vector<bool>> dp(n,vector<bool>(sum+1,false));
+        // for(int i=0;i<n;i++) dp[i][0]=true;
+        // dp[0][nums[0]]=true;
+        // for(int i=1;i<n;i++){
+        //     for(int t=1;t<=target;t++){
+        //         bool nt=dp[i-1][t];
+        //         bool take=false;
+        //         if(nums[i]<=t) take=dp[i-1][t-nums[i]];
+        //         dp[i][t]= nt || take;
+        //     }
+        // }
+        //return dp[n-1][target];
+        //Tc-O(n*target) Sc-O(target)
+        vector<bool> prev(sum+1,false),cur(sum+1,false);
+        prev[0]=cur[0]=true;
+        prev[nums[0]]=true;
         for(int i=1;i<n;i++){
             for(int t=1;t<=target;t++){
-                bool nt=dp[i-1][t];
+                bool nt=prev[t];
                 bool take=false;
-                if(nums[i]<=t) take=dp[i-1][t-nums[i]];
-                dp[i][t]= nt || take;
+                if(nums[i]<=t) take=prev[t-nums[i]];
+                cur[t]= nt || take;
             }
+            prev=cur;
         }
-        return dp[n-1][target];
+        return prev[target];
     }
 };

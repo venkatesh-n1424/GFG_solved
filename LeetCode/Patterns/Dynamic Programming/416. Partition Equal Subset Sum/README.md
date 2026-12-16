@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack
 
 ### 🚀 Performance
-- **Runtime:** 148 ms
-- **Memory:** 21 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
