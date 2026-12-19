@@ -98,7 +98,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Longest Common Subsequence
 - [ ] 01 Knapsack
 - [ ] Edit Distance
-- [x] [Coin Change](./C++/Medium/Coin Change/)
+- [x] [Coin Change](./C++/Medium/322. Coin Change/)
 - [x] [Partition Equal Subset Sum](./C++/Medium/416. Partition Equal Subset Sum/)
 
 ---
