@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack
 
 ### 🚀 Performance
-- **Runtime:** 56 ms
-- **Memory:** 49.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
