@@ -30,7 +30,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
-- [x] [Coin Change](./C++/Medium/Coin Change/)
+- [x] [Coin Change](./C++/Medium/322. Coin Change/)
 - [ ] Longest Increasing Subsequence
 - [ ] Longest Common Subsequence
 - [ ] Word Break
