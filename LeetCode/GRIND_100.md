@@ -90,7 +90,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
-- [x] [Coin Change](./C++/Medium/322. Coin Change/)
+- [x] [Coin Change](./C++/Medium/Coin Change/)
 - [ ] Word Break
 - [ ] Longest Increasing Subsequence
 - [x] [House Robber](./C++/Medium/198. House Robber/)
