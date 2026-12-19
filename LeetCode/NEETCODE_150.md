@@ -141,7 +141,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Unique Paths](./C++/Medium/62. Unique Paths/)
 - [ ] Longest Common Subsequence
 - [ ] Best Time to Buy and Sell Stock with Cooldown
-- [x] [Coin Change II](./C++/Medium/Coin Change II/)
+- [x] [Coin Change II](./C++/Medium/518. Coin Change II/)
 - [ ] Target Sum
 - [ ] Interleaving String
 - [ ] Longest Increasing Path in a Matrix
