@@ -32,7 +32,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
 - [x] [Coin Change](./C++/Medium/322. Coin Change/)
 - [ ] Longest Increasing Subsequence
-- [x] [Longest Common Subsequence](./C++/Medium/Longest Common Subsequence/)
+- [x] [Longest Common Subsequence](./C++/Medium/1250. Longest Common Subsequence/)
 - [ ] Word Break
 - [x] [Combination Sum](./C++/Medium/39. Combination Sum/)
 - [x] [House Robber](./C++/Medium/198. House Robber/)
