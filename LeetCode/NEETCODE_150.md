@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 75 / 150 (50.0%)
+- **Completed:** 76 / 150 (50.7%)
 
 ---
 
@@ -139,7 +139,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 2-D Dynamic Programming
 - [x] [Unique Paths](./C++/Medium/62. Unique Paths/)
-- [ ] Longest Common Subsequence
+- [x] [Longest Common Subsequence](./C++/Medium/Longest Common Subsequence/)
 - [ ] Best Time to Buy and Sell Stock with Cooldown
 - [x] [Coin Change II](./C++/Medium/518. Coin Change II/)
 - [ ] Target Sum
