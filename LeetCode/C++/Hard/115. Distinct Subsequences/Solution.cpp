@@ -33,15 +33,24 @@ public:
         // }
         // return dp[n][m];
         //Tc-O(n*m) Sc-O(m)
-        vector<ull> prev(m+1,0),cur(m+1,0);
-        prev[0]=cur[0]=1;
+        // vector<ull> prev(m+1,0),cur(m+1,0);
+        // prev[0]=cur[0]=1;
+        // for(int i=1;i<=n;i++){
+        //     for(int j=1;j<=m;j++){
+        //         if(s[i-1]==t[j-1]) cur[j]=prev[j-1]+prev[j];
+        //         else cur[j]=prev[j];
+        //     }
+        //     prev=cur;
+        // }
+        // return prev[m];
+        vector<ull> dp(m+1,0);
+        dp[0]=1;
         for(int i=1;i<=n;i++){
-            for(int j=1;j<=m;j++){
-                if(s[i-1]==t[j-1]) cur[j]=prev[j-1]+prev[j];
-                else cur[j]=prev[j];
+            for(int j=m;j>=1;j--){
+                if(s[i-1]==t[j-1]) dp[j]=dp[j-1]+dp[j];
+                else dp[j]=dp[j];
             }
-            prev=cur;
         }
-        return prev[m];
+        return dp[m];
     }
 };
