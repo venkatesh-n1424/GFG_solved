@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 76 / 150 (50.7%)
+- **Completed:** 77 / 150 (51.3%)
 
 ---
 
@@ -146,7 +146,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Interleaving String
 - [ ] Longest Increasing Path in a Matrix
 - [x] [Distinct Subsequences](./C++/Hard/115. Distinct Subsequences/)
-- [ ] Edit Distance
+- [x] [Edit Distance](./C++/Medium/Edit Distance/)
 - [ ] Burst Balloons
 - [ ] Regular Expression Matching
 

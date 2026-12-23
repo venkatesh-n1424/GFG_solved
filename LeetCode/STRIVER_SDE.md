@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 45 / 76 (59.2%)
+- **Completed:** 46 / 76 (60.5%)
 
 ---
 
@@ -97,7 +97,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Longest Increasing Subsequence
 - [x] [Longest Common Subsequence](./C++/Medium/1250. Longest Common Subsequence/)
 - [ ] 01 Knapsack
-- [ ] Edit Distance
+- [x] [Edit Distance](./C++/Medium/Edit Distance/)
 - [x] [Coin Change](./C++/Medium/322. Coin Change/)
 - [x] [Partition Equal Subset Sum](./C++/Medium/416. Partition Equal Subset Sum/)
 
