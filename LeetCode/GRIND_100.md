@@ -95,7 +95,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Longest Increasing Subsequence
 - [x] [House Robber](./C++/Medium/198. House Robber/)
 - [x] [Partition Equal Subset Sum](./C++/Medium/416. Partition Equal Subset Sum/)
-- [x] [Edit Distance](./C++/Medium/Edit Distance/)
+- [x] [Edit Distance](./C++/Medium/72. Edit Distance/)
 - [x] [Unique Paths](./C++/Medium/62. Unique Paths/)
 - [x] [Minimum Path Sum](./C++/Medium/64. Minimum Path Sum/)
 - [ ] Target Sum

@@ -146,7 +146,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Interleaving String
 - [ ] Longest Increasing Path in a Matrix
 - [x] [Distinct Subsequences](./C++/Hard/115. Distinct Subsequences/)
-- [x] [Edit Distance](./C++/Medium/Edit Distance/)
+- [x] [Edit Distance](./C++/Medium/72. Edit Distance/)
 - [ ] Burst Balloons
 - [ ] Regular Expression Matching
 
