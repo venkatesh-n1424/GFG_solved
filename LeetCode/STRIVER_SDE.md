@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 46 / 76 (60.5%)
+- **Completed:** 47 / 76 (61.8%)
 
 ---
 
@@ -15,7 +15,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Next Permutation
 - [x] [Maximum Subarray](./C++/Medium/53. Maximum Subarray/)
 - [ ] Sort Colors
-- [ ] Best Time to Buy and Sell Stock
+- [x] [Best Time to Buy and Sell Stock](./C++/Easy/121. Best Time to Buy and Sell Stock/)
 - [x] [Rotate Image](./C++/Medium/48. Rotate Image/)
 - [ ] Merge Intervals
 - [x] [Find the Duplicate Number](./C++/Medium/287. Find the Duplicate Number/)

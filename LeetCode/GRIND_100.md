@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 55 / 100 (55.0%)
+- **Completed:** 56 / 100 (56.0%)
 
 ---
 
@@ -100,7 +100,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Minimum Path Sum](./C++/Medium/64. Minimum Path Sum/)
 - [ ] Target Sum
 - [ ] Unique Binary Search Trees
-- [ ] Best Time to Buy and Sell Stock
+- [x] [Best Time to Buy and Sell Stock](./C++/Easy/121. Best Time to Buy and Sell Stock/)
 - [ ] Best Time to Buy and Sell Stock with Cooldown
 - [ ] Perfect Squares
 - [ ] Maximal Square
