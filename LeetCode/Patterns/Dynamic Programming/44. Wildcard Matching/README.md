@@ -8,8 +8,8 @@
 String, Dynamic Programming, Greedy, Recursion
 
 ### 🚀 Performance
-- **Runtime:** 38 ms
-- **Memory:** 10.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
