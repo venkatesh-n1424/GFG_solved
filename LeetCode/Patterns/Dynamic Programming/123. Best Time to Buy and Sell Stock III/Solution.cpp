@@ -18,17 +18,19 @@ public:
         //Tc-O(n*2*3) sc-O(n*2*3+n)
         // vector<vector<vector<int>>> dp(n,vector<vector<int>>(2,vector<int>(3,-1)));
         // return solve(0,1,2,n,prices,dp);
+        //Tc-O(n*2*3) sc-O(n*2*3)
         vector<vector<vector<int>>> dp(n+1,vector<vector<int>>(2,vector<int>(3,0)));
-        for(int i=0;i<n;i++){
-            for(int buy=0;buy<2;buy++){
-                dp[i][buy][0]=0;
-            }
-        }
-        for(int buy=0;buy<2;buy++){
-            for(int cap=1;cap<3;cap++){
-                dp[n][buy][cap]=0;
-            }
-        }
+        //optional becoz all are assigned to zero
+        // for(int i=0;i<n;i++){
+        //     for(int buy=0;buy<2;buy++){
+        //         dp[i][buy][0]=0;
+        //     }
+        // }
+        // for(int buy=0;buy<2;buy++){
+        //     for(int cap=1;cap<3;cap++){
+        //         dp[n][buy][cap]=0;
+        //     }
+        // }
         for(int i=n-1;i>=0;i--){
             for(int buy=0;buy<2;buy++){
                 for(int cap=1;cap<3;cap++){
