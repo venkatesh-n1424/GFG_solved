@@ -101,7 +101,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Target Sum
 - [ ] Unique Binary Search Trees
 - [x] [Best Time to Buy and Sell Stock](./C++/Easy/121. Best Time to Buy and Sell Stock/)
-- [x] [Best Time to Buy and Sell Stock with Cooldown](./C++/Medium/Best Time to Buy and Sell Stock with Cooldown/)
+- [x] [Best Time to Buy and Sell Stock with Cooldown](./C++/Medium/309. Best Time to Buy and Sell Stock with Cooldown/)
 - [ ] Perfect Squares
 - [ ] Maximal Square
 - [x] [Longest Valid Parentheses](./C++/Hard/32. Longest Valid Parentheses/)
