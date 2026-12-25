@@ -28,11 +28,20 @@ public:
         //     }
         // }
         // return dp[0][1];
-        vector<vector<int>> dp(n+2,vector<int>(2,0));
+
+        // vector<vector<int>> dp(n+2,vector<int>(2,0));
+        // for(int i=n-1;i>=0;i--){
+        //         dp[i][1]=max(-prices[i]+dp[i+1][0],dp[i+1][1]);
+        //         dp[i][0]=max(prices[i]+dp[i+2][1],dp[i+1][0]);
+        // }
+        // return dp[0][1];
+        vector<int> after2(2,0),after1(2,0),cur(2,0);
         for(int i=n-1;i>=0;i--){
-                dp[i][1]=max(-prices[i]+dp[i+1][0],dp[i+1][1]);
-                dp[i][0]=max(prices[i]+dp[i+2][1],dp[i+1][0]);
+                cur[1]=max(-prices[i]+after1[0],after1[1]);
+                cur[0]=max(prices[i]+after2[1],after1[0]);
+                after2=after1;
+                after1=cur;
         }
-        return dp[0][1];
+        return after1[1];
     }
 };
