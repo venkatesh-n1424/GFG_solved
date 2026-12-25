@@ -35,13 +35,23 @@ public:
         //         dp[i][0]=max(prices[i]+dp[i+2][1],dp[i+1][0]);
         // }
         // return dp[0][1];
-        vector<int> after2(2,0),after1(2,0),cur(2,0);
+        // vector<int> after2(2,0),after1(2,0),cur(2,0);
+        // for(int i=n-1;i>=0;i--){
+        //         cur[1]=max(-prices[i]+after1[0],after1[1]);
+        //         cur[0]=max(prices[i]+after2[1],after1[0]);
+        //         after2=after1;
+        //         after1=cur;
+        // }
+        // return after1[1];
+        int a2b,a1nb,a1b,cnb,cb;
+        a2b=a1nb=a1b=cnb=cb=0;
         for(int i=n-1;i>=0;i--){
-                cur[1]=max(-prices[i]+after1[0],after1[1]);
-                cur[0]=max(prices[i]+after2[1],after1[0]);
-                after2=after1;
-                after1=cur;
+                cb=max(-prices[i]+a1nb,a1b);
+                cnb=max(prices[i]+a2b,a1nb);
+                a2b=a1b;
+                a1nb=cnb;
+                a1b=cb;
         }
-        return after1[1];
+        return cb;
     }
 };
