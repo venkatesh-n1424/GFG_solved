@@ -8,8 +8,8 @@
 Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence
 
 ### 🚀 Performance
-- **Runtime:** 377 ms
-- **Memory:** 296.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

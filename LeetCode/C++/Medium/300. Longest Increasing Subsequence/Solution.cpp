@@ -10,17 +10,30 @@ public:
     // }
     int lengthOfLIS(vector<int>& nums) {
         int n=nums.size();
+        //Tc-O(n^2) sc-O(n^2+n)
         // vector<vector<int>> dp(n,vector<int>(n+1,-1));
         // return solve(0,-1,n,nums,dp);
-        vector<vector<int>> dp(n+1,vector<int>(n+1,0));
+        //Tc-O(n^2) sc-O(n^2)
+        // vector<vector<int>> dp(n+1,vector<int>(n+1,0));
+        // for(int i=n-1;i>=0;i--){
+        //     for(int prev=i-1;prev>=-1;prev--){
+        //         int nt=dp[i+1][prev+1];
+        //         int t=INT_MIN;
+        //         if(prev==-1 || nums[i]>nums[prev]) t=1+dp[i+1][i+1];
+        //         dp[i][prev+1]=max(nt,t);
+        //     }
+        // }
+        // return dp[0][0];
+        vector<int> after(n+1,0), cur(n+1,0);
         for(int i=n-1;i>=0;i--){
             for(int prev=i-1;prev>=-1;prev--){
-                int nt=dp[i+1][prev+1];
+                int nt=after[prev+1];
                 int t=INT_MIN;
-                if(prev==-1 || nums[i]>nums[prev]) t=1+dp[i+1][i+1];
-                dp[i][prev+1]=max(nt,t);
+                if(prev==-1 || nums[i]>nums[prev]) t=1+after[i+1];
+                cur[prev+1]=max(nt,t);
             }
+            after=cur;
         }
-        return dp[0][0];
+        return cur[0];
     }
 };
