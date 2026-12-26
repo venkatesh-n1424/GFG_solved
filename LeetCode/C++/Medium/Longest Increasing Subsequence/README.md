@@ -1,6 +1,6 @@
 # 📝 Longest Increasing Subsequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-increasing-subsequence)
+🔗 [Problem Link](https://leetcode.com/problems/longest-increasing-subsequence/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

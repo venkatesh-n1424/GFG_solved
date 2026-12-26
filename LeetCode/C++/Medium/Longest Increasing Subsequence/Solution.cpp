@@ -9,6 +9,7 @@ public:
     }
     int lengthOfLIS(vector<int>& nums) {
         int n=nums.size();
+        
         return solve(0,-1e4-1,n,nums);
     }
 };
