@@ -36,13 +36,17 @@ public:
         //     after=cur;
         // }
         // return cur[0];
-        vector<int> dp(n,1);
+        //Tc~O(n^2) sc-O(n)
+        vector<int> dp(n,1);//dp[i] LIS till i.
+        int maxi=1;
         for(int i=1;i<n;i++){
             for(int pi=0;pi<i;pi++){
-                if(nums[i]>nums[pi])
+                if(nums[i]>nums[pi]){
                     dp[i]=max(dp[i],dp[pi]+1);
+                    maxi=max(maxi,dp[i]);
+                }
             }
         }
-        return *max_element(dp.begin(),dp.end());
+        return maxi;
     }
 };
