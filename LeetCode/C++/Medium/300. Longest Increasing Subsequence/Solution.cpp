@@ -1,14 +1,16 @@
 class Solution {
 public:
-    int solve(int i,int prev,int n,vector<int>& nums){
+    int solve(int i,int prev,int n,vector<int>& nums,vector<vector<int>>& dp){
         if(i==n) return 0;
-        int nt=solve(i+1,prev,n,nums);
+        if(dp[i][prev+1]!=-1) return dp[i][prev+1];
+        int nt=solve(i+1,prev,n,nums,dp);
         int t=INT_MIN;
-        if(nums[i]>prev) t=1+solve(i+1,nums[i],n,nums);
-        return max(nt,t);
+        if(prev==-1 || nums[i]>nums[prev]) t=1+solve(i+1,i,n,nums,dp);
+        return dp[i][prev+1]=max(nt,t);
     }
     int lengthOfLIS(vector<int>& nums) {
         int n=nums.size();
-        return solve(0,-1e4-1,n,nums);
+        vector<vector<int>> dp(n,vector<int>(n+1,-1));
+        return solve(0,-1,n,nums,dp);
     }
 };

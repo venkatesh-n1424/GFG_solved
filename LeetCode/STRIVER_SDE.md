@@ -94,7 +94,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Clone Graph](./C++/Medium/133. Clone Graph/)
 - [x] [Course Schedule](./C++/Medium/207. Course Schedule/)
 - [x] [Number of Islands](./C++/Medium/200. Number of Islands/)
-- [x] [Longest Increasing Subsequence](./C++/Medium/Longest Increasing Subsequence/)
+- [x] [Longest Increasing Subsequence](./C++/Medium/300. Longest Increasing Subsequence/)
 - [x] [Longest Common Subsequence](./C++/Medium/1250. Longest Common Subsequence/)
 - [ ] 01 Knapsack
 - [x] [Edit Distance](./C++/Medium/72. Edit Distance/)

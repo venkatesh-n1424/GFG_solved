@@ -92,7 +92,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
 - [x] [Coin Change](./C++/Medium/322. Coin Change/)
 - [ ] Word Break
-- [x] [Longest Increasing Subsequence](./C++/Medium/Longest Increasing Subsequence/)
+- [x] [Longest Increasing Subsequence](./C++/Medium/300. Longest Increasing Subsequence/)
 - [x] [House Robber](./C++/Medium/198. House Robber/)
 - [x] [Partition Equal Subset Sum](./C++/Medium/416. Partition Equal Subset Sum/)
 - [x] [Edit Distance](./C++/Medium/72. Edit Distance/)
