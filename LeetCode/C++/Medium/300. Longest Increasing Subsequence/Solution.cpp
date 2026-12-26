@@ -24,16 +24,25 @@ public:
         //     }
         // }
         // return dp[0][0];
-        vector<int> after(n+1,0), cur(n+1,0);
-        for(int i=n-1;i>=0;i--){
-            for(int prev=i-1;prev>=-1;prev--){
-                int nt=after[prev+1];
-                int t=INT_MIN;
-                if(prev==-1 || nums[i]>nums[prev]) t=1+after[i+1];
-                cur[prev+1]=max(nt,t);
+        //Tc-O(n^2) sc-O(n)
+        // vector<int> after(n+1,0), cur(n+1,0);
+        // for(int i=n-1;i>=0;i--){
+        //     for(int prev=i-1;prev>=-1;prev--){
+        //         int nt=after[prev+1];
+        //         int t=INT_MIN;
+        //         if(prev==-1 || nums[i]>nums[prev]) t=1+after[i+1];
+        //         cur[prev+1]=max(nt,t);
+        //     }
+        //     after=cur;
+        // }
+        // return cur[0];
+        vector<int> dp(n,1);
+        for(int i=1;i<n;i++){
+            for(int pi=0;pi<i;pi++){
+                if(nums[i]>nums[pi])
+                    dp[i]=max(dp[i],dp[pi]+1);
             }
-            after=cur;
         }
-        return cur[0];
+        return *max_element(dp.begin(),dp.end());
     }
 };
