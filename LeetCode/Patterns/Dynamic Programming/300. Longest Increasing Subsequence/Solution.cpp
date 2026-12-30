@@ -48,18 +48,20 @@ public:
         //     }
         // }
         // return maxi;
-        //optinal Tc-O(nlogn) 
+        //optinal Tc-O(nlogn) Sc-O(n)
         vector<int> temp;
+        int len=1;
         temp.push_back(nums[0]);
         for(int i=1;i<n;i++){
             if(nums[i]>temp.back()){
                 temp.push_back(nums[i]);
+                len++;
             }
             else{
                 int idx=lower_bound(temp.begin(),temp.end(),nums[i]) - temp.begin();
                 temp[idx]=nums[i];
             }
         }
-        return temp.size();
+        return len;
     }
 };
