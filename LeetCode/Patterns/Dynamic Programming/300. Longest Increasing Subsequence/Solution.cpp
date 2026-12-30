@@ -37,16 +37,29 @@ public:
         // }
         // return cur[0];
         //Tc~O(n^2) sc-O(n)
-        vector<int> dp(n,1);//dp[i] LIS till i.
-        int maxi=1;
+        // vector<int> dp(n,1);//dp[i] LIS till i.
+        // int maxi=1;
+        // for(int i=1;i<n;i++){
+        //     for(int pi=0;pi<i;pi++){
+        //         if(nums[i]>nums[pi]){
+        //             dp[i]=max(dp[i],dp[pi]+1);
+        //             maxi=max(maxi,dp[i]);
+        //         }
+        //     }
+        // }
+        // return maxi;
+        //optinal Tc-O(nlogn) 
+        vector<int> temp;
+        temp.push_back(nums[0]);
         for(int i=1;i<n;i++){
-            for(int pi=0;pi<i;pi++){
-                if(nums[i]>nums[pi]){
-                    dp[i]=max(dp[i],dp[pi]+1);
-                    maxi=max(maxi,dp[i]);
-                }
+            if(nums[i]>temp.back()){
+                temp.push_back(nums[i]);
+            }
+            else{
+                int idx=lower_bound(temp.begin(),temp.end(),nums[i]) - temp.begin();
+                temp[idx]=nums[i];
             }
         }
-        return maxi;
+        return temp.size();
     }
 };
