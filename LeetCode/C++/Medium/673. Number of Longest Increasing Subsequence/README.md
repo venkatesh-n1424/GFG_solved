@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 29 ms
+- **Memory:** 17.3 MB
 
 ---
 
