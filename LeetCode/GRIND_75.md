@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 52 / 75 (69.3%)
+- **Completed:** 53 / 75 (70.7%)
 
 ---
 
@@ -81,7 +81,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Valid Parentheses](./C++/Easy/20. Valid Parentheses/)
 - [x] [Valid Palindrome](./C++/Easy/125. Valid Palindrome/)
 - [x] [Longest Palindromic Substring](./C++/Medium/5. Longest Palindromic Substring/)
-- [ ] Palindromic Substrings
+- [x] [Palindromic Substrings](./C++/Medium/647. Palindromic Substrings/)
 - [ ] Encode and Decode Strings
 
 ### 📂 Tree

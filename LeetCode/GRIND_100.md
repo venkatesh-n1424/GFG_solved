@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 59 / 100 (59.0%)
+- **Completed:** 60 / 100 (60.0%)
 
 ---
 
@@ -37,7 +37,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Decode String
 - [x] [Valid Palindrome](./C++/Easy/125. Valid Palindrome/)
 - [x] [Longest Palindromic Substring](./C++/Medium/5. Longest Palindromic Substring/)
-- [ ] Palindromic Substrings
+- [x] [Palindromic Substrings](./C++/Medium/647. Palindromic Substrings/)
 - [ ] Regular Expression Matching
 - [x] [Letter Combinations of a Phone Number](./C++/Medium/17. Letter Combinations of a Phone Number/)
 

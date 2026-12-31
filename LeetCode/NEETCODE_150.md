@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 81 / 150 (54.0%)
+- **Completed:** 82 / 150 (54.7%)
 
 ---
 
@@ -129,7 +129,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [House Robber](./C++/Medium/198. House Robber/)
 - [x] [House Robber II](./C++/Medium/213. House Robber II/)
 - [x] [Longest Palindromic Substring](./C++/Medium/5. Longest Palindromic Substring/)
-- [ ] Palindromic Substrings
+- [x] [Palindromic Substrings](./C++/Medium/647. Palindromic Substrings/)
 - [ ] Decode Ways
 - [x] [Coin Change](./C++/Medium/322. Coin Change/)
 - [ ] Maximum Product Subarray
