@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 80 / 150 (53.3%)
+- **Completed:** 81 / 150 (54.0%)
 
 ---
 
@@ -128,7 +128,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Min Cost Climbing Stairs](./C++/Easy/746. Min Cost Climbing Stairs/)
 - [x] [House Robber](./C++/Medium/198. House Robber/)
 - [x] [House Robber II](./C++/Medium/213. House Robber II/)
-- [ ] Longest Palindromic Substring
+- [x] [Longest Palindromic Substring](./C++/Medium/5. Longest Palindromic Substring/)
 - [ ] Palindromic Substrings
 - [ ] Decode Ways
 - [x] [Coin Change](./C++/Medium/322. Coin Change/)
