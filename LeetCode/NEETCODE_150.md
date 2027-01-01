@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 82 / 150 (54.7%)
+- **Completed:** 83 / 150 (55.3%)
 
 ---
 
@@ -132,7 +132,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Palindromic Substrings](./C++/Medium/647. Palindromic Substrings/)
 - [ ] Decode Ways
 - [x] [Coin Change](./C++/Medium/322. Coin Change/)
-- [ ] Maximum Product Subarray
+- [x] [Maximum Product Subarray](./C++/Medium/152. Maximum Product Subarray/)
 - [ ] Word Break
 - [x] [Longest Increasing Subsequence](./C++/Medium/300. Longest Increasing Subsequence/)
 - [x] [Partition Equal Subset Sum](./C++/Medium/416. Partition Equal Subset Sum/)
